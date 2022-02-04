@@ -1,7 +1,7 @@
 * [Home](https://github.com/gmgege/gmgege.github.io/wiki)
 * [Navigator]()
   * [Tool](Tool)
-* [Command]()
+* [DevOps]()
   * [Linux]()
   * [Git]()
   * [Maven]()
